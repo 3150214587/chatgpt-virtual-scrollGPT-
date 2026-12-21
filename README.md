@@ -4,6 +4,8 @@
 **GPT性能优化/GPT卡顿优化/GPT长对话卡顿/GPT前端优化/**
 40 【（6.0）失业在家的我写了GPT长对话优化工具 - 万能的momo | 小红书 - 你的生活兴趣社区】 😆 brL88kQftWmpDBZ 😆 https://www.xiaohongshu.com/discovery/item/69637564000000002202dfe5?source=webshare&xhsshare=pc_web&xsec_token=AB9lul4JtnDDDzI6IG1jhhhwNLFPQGf1If2GpEQbZAOQQ=&xsec_source=pc_share
 https://www.xiaohongshu.com/user/profile/637cd41f000000001f014363
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
 **Below is the bilingual introduction in Chinese and English:**  
 **以下为中英文双语介绍：**
 
